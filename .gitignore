@@ -1,0 +1,7 @@
+# Ignore everything
+*
+
+# Track only required files
+!.gitignore
+!*.ipynb
+!names.txt
